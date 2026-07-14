@@ -1,0 +1,37 @@
+{
+  "name": "pi-codex-compatibility",
+  "version": "0.1.0",
+  "description": "Codex apply_patch compatibility for the pi coding agent",
+  "type": "module",
+  "license": "MIT",
+  "author": "samanthar0se",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samanthar0se/pi-codex-compatibility.git"
+  },
+  "homepage": "https://github.com/samanthar0se/pi-codex-compatibility#readme",
+  "bugs": "https://github.com/samanthar0se/pi-codex-compatibility/issues",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "codex",
+    "apply-patch"
+  ],
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node ./scripts/check.mjs"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/codex-compat/index.ts"
+    ]
+  }
+}
